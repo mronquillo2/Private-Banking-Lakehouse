@@ -1,0 +1,51 @@
+client_id,first_name,last_name,email,advisory_tier,risk_profile,region,onboarded_date,relationship_manager_id
+PB-1001,Marcus,Sterling,marcus.sterling1@examplewealth.com,Ultra High Net Worth,Moderate,Northeast - New York,2020-10-12,RM-112
+PB-1002,Marcus,Alvarez,marcus.alvarez2@examplewealth.com,Private Wealth,Aggressive Growth,Midwest - Chicago,2020-03-02,RM-102
+PB-1003,David,Kowalski,david.kowalski3@examplewealth.com,Private Wealth,Conservative,Northeast - New York,2024-01-06,RM-111
+PB-1004,Hannah,Sinclair,hannah.sinclair4@examplewealth.com,Private Wealth,Balanced Growth,Midwest - Chicago,2024-04-03,RM-103
+PB-1005,Claire,Chen,claire.chen5@examplewealth.com,Private Wealth,Moderate,West - San Francisco,2020-07-28,RM-102
+PB-1006,Claire,Vance,claire.vance6@examplewealth.com,Private Wealth,Balanced Growth,West - San Francisco,2024-07-10,RM-101
+PB-1007,Julian,Alvarez,julian.alvarez7@examplewealth.com,Private Wealth,Aggressive Growth,Midwest - Chicago,2023-02-04,RM-105
+PB-1008,Victor,Chen,victor.chen8@examplewealth.com,Ultra High Net Worth,Conservative,Midwest - Chicago,2023-09-16,RM-104
+PB-1009,Priya,Vance,priya.vance9@examplewealth.com,Family Office,Conservative,Southeast - Miami,2021-07-23,RM-108
+PB-1010,Arthur,Patel,arthur.patel10@examplewealth.com,Private Wealth,Moderate,West - San Francisco,2023-12-08,RM-111
+PB-1011,Marcus,Bennett,marcus.bennett11@examplewealth.com,Ultra High Net Worth,Moderate,Northeast - New York,2022-08-04,RM-107
+PB-1012,Priya,Alvarez,priya.alvarez12@examplewealth.com,Private Wealth,Balanced Growth,Midwest - Chicago,2021-04-14,RM-101
+PB-1013,Arthur,Sinclair,arthur.sinclair13@examplewealth.com,Private Wealth,Moderate,West - San Francisco,2021-03-11,RM-111
+PB-1014,Julian,Sinclair,julian.sinclair14@examplewealth.com,Family Office,Aggressive Growth,Northeast - New York,2021-06-26,RM-103
+PB-1015,David,Alvarez,david.alvarez15@examplewealth.com,Private Wealth,Aggressive Growth,Southeast - Miami,2022-01-11,RM-104
+PB-1016,Sophia,Alvarez,sophia.alvarez16@examplewealth.com,Private Wealth,Conservative,Midwest - Chicago,2020-11-09,RM-111
+PB-1017,Sophia,Sinclair,sophia.sinclair17@examplewealth.com,Ultra High Net Worth,Aggressive Growth,Southeast - Miami,2023-05-05,RM-108
+PB-1018,Hannah,Mercer,hannah.mercer18@examplewealth.com,Family Office,Conservative,Midwest - Chicago,2023-10-28,RM-109
+PB-1019,Priya,Chen,priya.chen19@examplewealth.com,Private Wealth,Aggressive Growth,Northeast - New York,2022-07-18,RM-101
+PB-1020,Priya,Alvarez,priya.alvarez20@examplewealth.com,Ultra High Net Worth,Conservative,West - San Francisco,2024-09-19,RM-111
+PB-1021,Hannah,Bennett,hannah.bennett21@examplewealth.com,Private Wealth,Balanced Growth,Northeast - New York,2023-01-09,RM-109
+PB-1022,Eleanor,Bennett,eleanor.bennett22@examplewealth.com,Private Wealth,Conservative,Midwest - Chicago,2025-03-17,RM-106
+PB-1023,Priya,Kowalski,priya.kowalski23@examplewealth.com,Private Wealth,Conservative,Midwest - Chicago,2024-02-07,RM-108
+PB-1024,Marcus,Alvarez,marcus.alvarez24@examplewealth.com,Ultra High Net Worth,Moderate,Southeast - Miami,2025-04-23,RM-109
+PB-1025,Sophia,Mercer,sophia.mercer25@examplewealth.com,Private Wealth,Aggressive Growth,Northeast - New York,2025-03-17,RM-109
+PB-1026,David,Mercer,david.mercer26@examplewealth.com,Private Wealth,Balanced Growth,Southeast - Miami,2025-01-16,RM-109
+PB-1027,Julian,Vance,julian.vance27@examplewealth.com,Private Wealth,Conservative,West - San Francisco,2020-02-13,RM-110
+PB-1028,Hannah,Kowalski,hannah.kowalski28@examplewealth.com,Ultra High Net Worth,Conservative,Midwest - Chicago,2023-12-20,RM-111
+PB-1029,Eleanor,Kowalski,eleanor.kowalski29@examplewealth.com,Private Wealth,Conservative,West - San Francisco,2020-05-25,RM-109
+PB-1030,David,Mercer,david.mercer30@examplewealth.com,Ultra High Net Worth,Moderate,Northeast - New York,2024-01-21,RM-110
+PB-1031,Victor,Okafor,victor.okafor31@examplewealth.com,Private Wealth,Aggressive Growth,Southeast - Miami,2021-01-24,RM-102
+PB-1032,Marcus,Sinclair,marcus.sinclair32@examplewealth.com,Private Wealth,Aggressive Growth,Southeast - Miami,2024-11-04,RM-112
+PB-1033,Eleanor,Vance,eleanor.vance33@examplewealth.com,Private Wealth,Balanced Growth,Midwest - Chicago,2021-05-24,RM-104
+PB-1034,David,Alvarez,david.alvarez34@examplewealth.com,Private Wealth,Aggressive Growth,Northeast - New York,2021-07-24,RM-108
+PB-1035,David,Vance,david.vance35@examplewealth.com,Private Wealth,Conservative,Midwest - Chicago,2023-08-28,RM-109
+PB-1036,Eleanor,Vance,eleanor.vance36@examplewealth.com,Family Office,Moderate,Northeast - New York,2022-04-12,RM-108
+PB-1037,Julian,Kowalski,julian.kowalski37@examplewealth.com,Family Office,Conservative,Northeast - New York,2022-02-15,RM-101
+PB-1038,Claire,Mercer,claire.mercer38@examplewealth.com,Family Office,Aggressive Growth,West - San Francisco,2022-05-16,RM-112
+PB-1039,Hannah,Okafor,hannah.okafor39@examplewealth.com,Private Wealth,Balanced Growth,Northeast - New York,2025-06-06,RM-101
+PB-1040,Victor,Alvarez,victor.alvarez40@examplewealth.com,Private Wealth,Balanced Growth,Midwest - Chicago,2020-04-12,RM-110
+PB-1041,Julian,Alvarez,julian.alvarez41@examplewealth.com,Family Office,Moderate,Midwest - Chicago,2025-05-21,RM-109
+PB-1042,Marcus,Patel,marcus.patel42@examplewealth.com,Private Wealth,Conservative,Northeast - New York,2022-04-06,RM-102
+PB-1043,Victor,Kowalski,victor.kowalski43@examplewealth.com,Ultra High Net Worth,Conservative,Midwest - Chicago,2022-05-08,RM-111
+PB-1044,Victor,Bennett,victor.bennett44@examplewealth.com,Private Wealth,Balanced Growth,Northeast - New York,2023-10-03,RM-112
+PB-1045,Arthur,Kowalski,arthur.kowalski45@examplewealth.com,Private Wealth,Moderate,West - San Francisco,2022-07-25,RM-106
+PB-1046,Marcus,Sterling,marcus.sterling46@examplewealth.com,Private Wealth,Conservative,Midwest - Chicago,2023-01-06,RM-104
+PB-1047,Hannah,Mercer,hannah.mercer47@examplewealth.com,Private Wealth,Balanced Growth,Midwest - Chicago,2024-12-05,RM-104
+PB-1048,Arthur,Mercer,arthur.mercer48@examplewealth.com,Private Wealth,Balanced Growth,Midwest - Chicago,2023-09-29,RM-109
+PB-1049,Priya,Vance,priya.vance49@examplewealth.com,Family Office,Moderate,West - San Francisco,2020-08-24,RM-102
+PB-1050,Hannah,Patel,hannah.patel50@examplewealth.com,Private Wealth,Moderate,West - San Francisco,2021-02-20,RM-111
