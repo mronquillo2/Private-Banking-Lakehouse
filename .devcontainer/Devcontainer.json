@@ -1,0 +1,13 @@
+{
+  "name": "Private Banking Lakehouse",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "pip install --upgrade pip && pip install pandas numpy requests dbt-databricks",
+  "customizations": {
+    "vscode": {
+      "extensions": [ 
+        "ms-python.python",
+        "innoverio.vscode-dbt-power-user"
+      ]
+    }
+  }
+}
